@@ -36,7 +36,7 @@
 - **Язык**: Python 3.12  
 - **Библиотеки**:  
   - `python-telegram-bot` (API Telegram)  
-  - `SQLite` / `PostgreSQL` (хранение данных)  
+  - `SQLite` (хранение данных)  
   - `matplotlib` (графики)  
   - `logging` (логирование)  
 
